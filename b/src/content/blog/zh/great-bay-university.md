@@ -10,7 +10,7 @@ tags:
 draft: true
 ---
 
-我目前是 EPFL 的博士后研究员，在 HexHive 实验室与 Mathias Payer 教授合作。我于 2023 年在浙江大学获得博士学位，导师为 Yajin Zhou 教授。我的研究方向是系统安全，致力于建立贯穿整个技术栈的信任链：从底层软件到用户应用，从单台计算机到大规模分布式和异构系统。我的工作发表于 IEEE S&P、USENIX Security、ACM CCS 和 ISOC NDSS 等顶级安全会议，并曾获得 USENIX Security'24、ACM RAID'24 和 USENIX WOOT'26 最佳论文奖。2027 年 1 月，我将加入大湾区大学任助理教授，并在那里组建 55AA Security Lab。
+我于 2023 年在浙江大学获得博士学位，导师为 Yajin Zhou 教授。此后我在 EPFL 的 HexHive 实验室与 Mathias Payer 教授合作，担任博士后研究员，至 2026 年 10 月结束。我的研究方向是系统安全，致力于建立贯穿整个技术栈的信任链：从底层软件到用户应用，从单台计算机到大规模分布式和异构系统。我的工作发表于 IEEE S&P、USENIX Security、ACM CCS 和 ISOC NDSS 等顶级安全会议，并曾获得 USENIX Security'24、ACM RAID'24 和 USENIX WOOT'26 最佳论文奖。2027 年 1 月，我将加入大湾区大学任助理教授，并在那里组建 55AA Security Lab。
 
 ## 大湾区大学是什么
 
