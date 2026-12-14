@@ -1,5 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import blogIndex from '../data/blog.json';
+import { compareNewestFirst, orderPublishedFirst } from './blog-order.mjs';
 
 const includeDrafts = import.meta.env.DEV;
 
@@ -11,10 +12,10 @@ export async function getBlogPosts(): Promise<CollectionEntry<'blog'>[]> {
     const post = postsByKey.get(key);
     if (!post) throw new Error(`Blog index references missing Markdown post: ${key}`);
     return post;
-  }).sort((a, b) => b.data.date.localeCompare(a.data.date));
+  });
 
-  if (!includeDrafts) return indexed;
+  if (!includeDrafts) return orderPublishedFirst(indexed);
 
   const drafts = posts.filter((post) => !blogIndex.entries.includes(`${post.data.language}/${post.data.slug}`));
-  return [...indexed, ...drafts].sort((a, b) => b.data.date.localeCompare(a.data.date));
+  return orderPublishedFirst([...indexed, ...drafts]);
 }
