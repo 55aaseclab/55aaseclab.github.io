@@ -29,7 +29,7 @@ draft: true
 
 我们想在这个空档里组织一个小而快的联合体：实验室负责问题与学生培养，工程化与成果转化由 VOC 承担，行政与系统运维由 SSC 支撑。我们希望把科技转化闭环起来，知行合一：从实践中获得灵感，成为第一个解决实际问题的先驱者，再尝试落地。
 
-[协作协议](https://github.com/55aaseclab/constitution/blob/main/PROTOCOL.md)是这些工作的共同规则。学生在培养过程中会反复用到它。
+协作协议见[PROTOCOL.md](https://github.com/55aaseclab/constitution/blob/main/PROTOCOL.md)。
 
 ## 学生过程管理：五个节点
 
