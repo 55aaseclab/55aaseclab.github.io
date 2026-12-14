@@ -1,6 +1,6 @@
 ---
 title: "The Great Bay University I Will Join: No Major in Year One, Dual Mentors, and Campus Life"
-description: "An overview of Great Bay University's distinctive programs, faculty, and campus life, and of the 55AA Security Lab Qiang Liu will establish there: encouraging undergraduates to join research, supporting master's and PhD students in external internships and academic conferences, and advancing short visits to Switzerland."
+description: "An overview of Great Bay University's distinctive programs, faculty, and campus life, and of the lab I will establish there: encouraging undergraduates to join research, supporting master's and PhD students in external internships and academic conferences, and advancing short visits to Switzerland."
 date: "2026-12-14"
 language: "en"
 slug: "great-bay-university"
@@ -10,11 +10,11 @@ tags:
 draft: true
 ---
 
+I am a postdoctoral researcher at EPFL, working with Prof. Mathias Payer in the HexHive laboratory. I received my PhD in 2023 from Zhejiang University under the guidance of Prof. Yajin Zhou. My research is in system security, aiming to establish a chain of trust across the full technology stack, from low-level software to user applications, and from individual computers to large-scale distributed and heterogeneous systems. My work has appeared at IEEE S&P, USENIX Security, ACM CCS, and ISOC NDSS, and has received best paper awards at USENIX Security'24, ACM RAID'24, and USENIX WOOT'26. In January 2027, I will join Great Bay University as an Assistant Professor, where I will establish the 55AA Security Lab.
+
 ## What is Great Bay University?
 
 Great Bay University (GBU) is a newly established undergraduate university. In June 2025, the Ministry of Education approved its establishment. In December of the same year, the university held its founding ceremony at the Songshan Lake campus in Dongguan, Guangdong. Its founding president, Tian Gang, is a member of the Chinese Academy of Sciences.[^1][^2]
-
-Qiang Liu will join Great Bay University as an Assistant Professor in January 2027, where he will establish the 55AA Security Lab.
 
 ## How it differs from a traditional university
 
@@ -30,16 +30,16 @@ Qiang Liu will join Great Bay University as an Assistant Professor in January 20
 - **Dormitories.** Undergraduate men live in Building A and women in Building C, in four-person rooms. Graduate men live in Building B and women in Building C, in two-person rooms for master's students and single rooms for PhD students. Rooms are equipped with a shared refrigerator, dryer, water dispenser, air conditioning, private bathroom, and Wi-Fi, with 24-hour electricity and hot water. The ground floor has a student activity room, a gym, and a care service station.[^3]
 - **Dining.** The canteen offers Chinese fast food, premium stir-fried dishes, private-room cooking, and a drink bar. Breakfast is served from 7:00 to 9:00, lunch from 11:00 to 13:00, and dinner from 17:00 to 20:30. There are also a coffee and light-meal outlet and a 24-hour unstaffed campus store.[^3]
 
-## Qiang Liu's plans at Great Bay University
+## My plans at Great Bay University
 
-The following are Qiang Liu's plans. Specific arrangements depend on official university rules and available funding:
+The following are my plans. Specific arrangements depend on official university rules and available funding:
 
 - **Encourage undergraduates to join research groups**, so that they engage with real research problems early.
 - **Support master's and PhD students in external internships and academic conferences**, within the rules set by the university.
 - **Advance short visits to Switzerland.** Where conditions allow, arrange short visits for students to Switzerland.
 - **Provide subsidies where feasible**, within the limits of the university's and the project's funding, to support students who take part in research, internships, and academic exchange.
 
-Prospective students who are interested in research or applications can contact Qiang Liu through the contact page of this website.
+Prospective students who are interested in research or applications can contact me through the contact page of this website.
 
 ## References
 
