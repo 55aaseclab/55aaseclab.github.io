@@ -31,6 +31,8 @@ draft: true
 
 协作协议见[PROTOCOL.md](https://github.com/55aaseclab/constitution/blob/main/PROTOCOL.md)。
 
+![做事的闭环：提出、分工、执行、交付、验收、复盘](/blog/join-55aa-security-lab/zh-loop.svg)
+
 ## 学生过程管理：五个节点
 
 每个课题都沿着同样的五个节点推进：
