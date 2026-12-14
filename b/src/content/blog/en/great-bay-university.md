@@ -23,11 +23,11 @@ Great Bay University (GBU) is a newly established undergraduate university. In J
 - **Large-scale science facilities.** The university has established cooperation with large scientific facilities, including the China Spallation Neutron Source.[^1]
 - **Faculty.** According to media reports, the university has more than 300 research faculty, all of whom hold a PhD. Over 70% have overseas study or work experience, and 78 are national-level talents.[^1]
 - **Inaugural cohort.** The first intake in 2025 enrolled 80 undergraduates from 53 high schools in 16 cities in Guangdong. Five undergraduate majors were initially offered: Mathematics and Applied Mathematics, Physics, Materials Science and Engineering, Computer Science and Technology, and Industrial Engineering.[^1]
-- **Location.** The Songshan Lake campus lies within the preparatory zone of the Greater Bay Area Comprehensive National Science Center.[^1]
+- **Location.** The university runs on a "one university, two campuses" plan, with campuses at Songshan Lake and Binhai Bay. The Songshan Lake campus lies within the preparatory zone of the Greater Bay Area Comprehensive National Science Center.[^1][^4]
 
 ## Campus life
 
-- **Dormitories.** Undergraduate men live in Building A and women in Building C, in four-person rooms. Graduate men live in Building B and women in Building C, in two-person rooms for master's students and single rooms for PhD students. Rooms are equipped with a shared refrigerator, dryer, water dispenser, air conditioning, private bathroom, and Wi-Fi, with 24-hour electricity and hot water. The ground floor has a student activity room, a gym, and a care service station.[^3]
+- **Dormitories (Songshan Lake campus).** Undergraduate men live in Building A and women in Building C, in four-person rooms. Graduate men live in Building B and women in Building C, in two-person rooms for master's students and single rooms for PhD students. Rooms are equipped with a shared refrigerator, dryer, water dispenser, air conditioning, private bathroom, and Wi-Fi, with 24-hour electricity and hot water. The ground floor has a student activity room, a gym, and a care service station.[^3]
 - **Dining.** The canteen offers Chinese fast food, premium stir-fried dishes, private-room cooking, and a drink bar. Breakfast is served from 7:00 to 9:00, lunch from 11:00 to 13:00, and dinner from 17:00 to 20:30. There are also a coffee and light-meal outlet and a 24-hour unstaffed campus store.[^3]
 
 ## My plans at Great Bay University
@@ -44,3 +44,4 @@ Prospective students who are interested in research or applications can contact 
 [^1]: Sina Finance, "Great Bay University Officially Established: Students Do Not Choose a Major in Their First Year" (大湾区大学正式成立！学生大一入学后，先不分专业), December 6, 2025. <https://finance.sina.com.cn/jjxw/2025-12-06/doc-infzvstp4682790.shtml>. Accessed December 14, 2026.
 [^2]: 21st Century Business Herald (21 经济网), "Great Bay University Opens Today: Freshmen Do Not Choose a Major After Enrollment" (就在今天，大湾区大学来了！大一新生入学后先不分专业), December 6, 2025. <https://www.21jingji.com/article/20251206/herald/08c2cd585566c45a5b233faf380ca53d.html>. Accessed December 14, 2026.
 [^3]: Great Bay University official website, "Songshan Lake Campus" (松山湖校区). <https://www.gbu.edu.cn/campus.html>. Accessed December 14, 2026.
+[^4]: Sina Finance, "Great Bay University Comes to Town with Two Campuses, Songshan Lake and Binhai Bay" (大湾区大学来了 设置松山湖、滨海湾两个校区), June 12, 2025. <https://finance.sina.com.cn/jjxw/2025-06-12/doc-inezuhup8527935.shtml>. Accessed December 14, 2026.
