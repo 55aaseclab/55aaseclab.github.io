@@ -27,7 +27,7 @@ Great Bay University (GBU) is a newly established undergraduate university. In J
 
 ## Campus life
 
-- **Dormitories (Songshan Lake campus).** Undergraduate men live in Building A and women in Building C, in four-person rooms. Graduate men live in Building B and women in Building C, in two-person rooms for master's students and single rooms for PhD students. Rooms are equipped with a shared refrigerator, dryer, water dispenser, air conditioning, private bathroom, and Wi-Fi, with 24-hour electricity and hot water. The ground floor has a student activity room, a gym, and a care service station.[^3]
+- **Dormitories.** Undergraduate men live in Building A and women in Building C, in four-person rooms. Graduate men live in Building B and women in Building C, in two-person rooms for master's students and single rooms for PhD students. Rooms are equipped with a shared refrigerator, dryer, water dispenser, air conditioning, private bathroom, and Wi-Fi, with 24-hour electricity and hot water. The ground floor has a student activity room, a gym, and a care service station.[^3]
 - **Dining.** The canteen offers Chinese fast food, premium stir-fried dishes, private-room cooking, and a drink bar. Breakfast is served from 7:00 to 9:00, lunch from 11:00 to 13:00, and dinner from 17:00 to 20:30. There are also a coffee and light-meal outlet and a 24-hour unstaffed campus store.[^3]
 
 ## My plans at Great Bay University
