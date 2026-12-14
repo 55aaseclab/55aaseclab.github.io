@@ -39,9 +39,7 @@ The following are my plans. Specific arrangements depend on official university 
 - **Advance short visits to Switzerland.** Where conditions allow, arrange short visits for students to Switzerland.
 - **Provide subsidies where feasible**, within the limits of the university's and the project's funding, to support students who take part in research, internships, and academic exchange.
 
-Prospective students who are interested in research or applications can contact me through the contact page of this website.
-
-## References
+Prospective students who are interested in research or applications can contact me through the [contact form](https://docs.google.com/forms/d/e/1FAIpQLScy2h5vwjSw6sRBQks8m0xfBdFsZQAOtp-Z3zD2cQJ58l_pRg/viewform?usp=dialog).
 
 [^1]: Sina Finance, "Great Bay University Officially Established: Students Do Not Choose a Major in Their First Year" (大湾区大学正式成立！学生大一入学后，先不分专业), December 6, 2025. <https://finance.sina.com.cn/jjxw/2025-12-06/doc-infzvstp4682790.shtml>. Accessed December 14, 2026.
 [^2]: 21st Century Business Herald (21 经济网), "Great Bay University Opens Today: Freshmen Do Not Choose a Major After Enrollment" (就在今天，大湾区大学来了！大一新生入学后先不分专业), December 6, 2025. <https://www.21jingji.com/article/20251206/herald/08c2cd585566c45a5b233faf380ca53d.html>. Accessed December 14, 2026.
