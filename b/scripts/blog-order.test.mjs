@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { compareNewestFirst } from '../src/lib/blog-order.mjs';
+import { compareNewestFirst, orderPublishedFirst } from '../src/lib/blog-order.mjs';
 
 const post = (name, data) => ({ id: name, data });
 
@@ -40,4 +40,15 @@ test('a post without datetime sorts as the start of its date', () => {
   ];
   const ids = [...posts].sort(compareNewestFirst).map((p) => p.id);
   assert.deepEqual(ids, ['with-time', 'no-time']);
+});
+
+test('drafts are listed after published posts, even when newer', () => {
+  const posts = [
+    post('draft-newest', { date: '2026-12-14', datetime: '2026-12-14T10:07:40Z', draft: true }),
+    post('published-old', { date: '2026-09-19', datetime: '2026-09-19T15:01:08Z', draft: false }),
+    post('published-new', { date: '2026-12-14', datetime: '2026-12-14T09:12:02Z' }),
+    post('draft-old', { date: '2026-09-01', draft: true }),
+  ];
+  const ids = orderPublishedFirst(posts).map((p) => p.id);
+  assert.deepEqual(ids, ['published-new', 'published-old', 'draft-newest', 'draft-old']);
 });
