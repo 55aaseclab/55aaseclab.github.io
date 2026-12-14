@@ -10,9 +10,7 @@ tags:
 draft: true
 ---
 
-My name is Qiang Liu. I received my PhD in 2023 from Zhejiang University under the guidance of Prof. Yajin Zhou. I then worked as a postdoctoral researcher at EPFL's HexHive laboratory with Prof. Mathias Payer until October 2026. My research is in system security, aiming to establish a chain of trust across the full technology stack, from low-level software to user applications, and from individual computers to large-scale distributed and heterogeneous systems. My work has appeared at IEEE S&P, USENIX Security, ACM CCS, and ISOC NDSS, and has received best paper awards at USENIX Security'24, ACM RAID'24, and USENIX WOOT'26. In January 2027, I will join Great Bay University as an Assistant Professor, where I will establish the 55AA Security Lab.
-
-Life is a long journey. I grew up in a small border town, and my path has since taken me to Beijing, Hangzhou, and Switzerland, and now to Dongguan. In Beijing, I studied electrical engineering at the Beijing Institute of Technology. In Hangzhou, at Zhejiang University, I found my way into cybersecurity. In Switzerland, at EPFL, I worked with a research community that takes system security seriously, and it pushed my thinking further. Each place has reshaped how I see problems, and joining Great Bay University is a continuation of that journey.
+My name is Qiang Liu. Life is a long journey. I grew up in a small border town, and my path has since taken me to Beijing, Hangzhou, Switzerland, and now Dongguan. I first came into contact with security in Beijing, entered the field for my PhD at Zhejiang University in Hangzhou, and worked in Switzerland with a research community at EPFL that takes system security seriously, which pushed my thinking further. Each place has reshaped how I see problems. In January 2027, I will join Great Bay University as an Assistant Professor and establish the 55AA Security Lab, a continuation of that journey. For more on my research and background, see my [profile](/en/people/qiang-liu/).
 
 ## What is Great Bay University?
 
