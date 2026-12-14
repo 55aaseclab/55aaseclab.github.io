@@ -2,6 +2,7 @@
 title: "加入 55AA Security Lab：一个 AI 原生的系统安全实验室"
 description: "55AA Security Lab 的研究方向、按学生过程管理组织的培养方式，以及学生最关心的问题：毕业去向、导师投入、组内资源与毕业条件。"
 date: "2026-12-14"
+datetime: "2026-12-14T10:07:40Z"
 language: "zh"
 slug: "join-55aa-security-lab"
 tags:

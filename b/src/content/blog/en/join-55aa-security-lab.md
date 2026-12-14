@@ -2,6 +2,7 @@
 title: "Join 55AA Security Lab: An AI-Native Lab for System Security"
 description: "The research directions of 55AA Security Lab, how we organize training around student process management, and the questions students ask most: job prospects, advisor involvement, lab resources, and graduation."
 date: "2026-12-14"
+datetime: "2026-12-14T10:07:40Z"
 language: "en"
 slug: "join-55aa-security-lab"
 tags:
