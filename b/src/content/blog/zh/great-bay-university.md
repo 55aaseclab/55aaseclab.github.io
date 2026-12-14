@@ -39,9 +39,7 @@ draft: true
 - **推进瑞士短期访学**。在条件允许时，安排学生前往瑞士进行短期访学。
 - **力所能及地给予补贴**，在学校和经费允许的范围内，为参与科研、实习和学术交流的学生提供支持。
 
-有意参与科研或申请的同学，可以通过本站的联系页面与我取得联系。
-
-## 参考资料
+有意参与科研或申请的同学，可以通过[联系表单](https://docs.google.com/forms/d/e/1FAIpQLScy2h5vwjSw6sRBQks8m0xfBdFsZQAOtp-Z3zD2cQJ58l_pRg/viewform?usp=dialog)与我取得联系。
 
 [^1]: 新浪财经，《大湾区大学正式成立！学生大一入学后，先不分专业》，2025 年 12 月 6 日，<https://finance.sina.com.cn/jjxw/2025-12-06/doc-infzvstp4682790.shtml>，访问日期 2026 年 12 月 14 日。
 [^2]: 21 经济网，《就在今天，大湾区大学来了！大一新生入学后先不分专业》，2025 年 12 月 6 日，<https://www.21jingji.com/article/20251206/herald/08c2cd585566c45a5b233faf380ca53d.html>，访问日期 2026 年 12 月 14 日。
