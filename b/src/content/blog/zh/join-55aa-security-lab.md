@@ -29,6 +29,8 @@ draft: true
 
 在 AI 的新时代，我们想在这个空档里组织一个小而快的联合体：实验室负责问题与学生培养，工程化与成果转化由 创业运营中心（VOC）承担，行政与系统运维由共享支持中心（SSC）支撑。我们希望把科技转化闭环起来，知行合一：从实践中获得灵感，成为第一个解决实际问题的先驱者，再尝试落地，把技术推向市场，经受检验。
 
+李彦宏在 2026 年百度世界大会上提出，未来岗位不会消失，但会收敛为两类：Builder（创造新东西的人）和 Seller（负责人与人之间的沟通、建立信任的人）。[^3] 我们希望实验室里的人既能做 Builder，也能学会 Seller 的连接工作，把成果拿到外面去检验。
+
 协作协议见[PROTOCOL.md](https://github.com/55aaseclab/constitution/blob/main/PROTOCOL.md)。
 
 ![做事的闭环：提出、分工、执行、交付、验收、复盘](/blog/join-55aa-security-lab/zh-loop.svg)
@@ -103,3 +105,4 @@ draft: true
 有兴趣的同学可以通过[联系表单](https://docs.google.com/forms/d/e/1FAIpQLScy2h5vwjSw6sRBQks8m0xfBdFsZQAOtp-Z3zD2cQJ58l_pRg/viewform?usp=dialog)与我取得联系。想好自己的问题再来，会更容易谈清楚。
 [^1]: 白宫科技政策办公室，《科学：新的黄金时代》（Science: A New Golden Age），2026 年 7 月 21 日提交总统。本文转述依据下方解读。
 [^2]: 智源社区，《白宫〈科学：新的黄金时代〉报告解读》，<https://hub.baai.ac.cn/view/56694>，访问日期 2026 年 12 月 14 日。
+[^3]: 凤凰网，《李彦宏：百度世界大会谈 AI 就业，未来岗位收敛为 Builder 和 Seller 两类》，2026 年 11 月 12 日，<https://original.ifeng.com/c/8xzJSaY1ptX>，访问日期 2026 年 12 月 14 日。报道中的概念为记者转述，非原话。
