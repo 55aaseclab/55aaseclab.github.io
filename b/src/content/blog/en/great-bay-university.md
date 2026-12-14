@@ -12,6 +12,8 @@ draft: true
 
 My name is Qiang Liu. I received my PhD in 2023 from Zhejiang University under the guidance of Prof. Yajin Zhou. I then worked as a postdoctoral researcher at EPFL's HexHive laboratory with Prof. Mathias Payer until October 2026. My research is in system security, aiming to establish a chain of trust across the full technology stack, from low-level software to user applications, and from individual computers to large-scale distributed and heterogeneous systems. My work has appeared at IEEE S&P, USENIX Security, ACM CCS, and ISOC NDSS, and has received best paper awards at USENIX Security'24, ACM RAID'24, and USENIX WOOT'26. In January 2027, I will join Great Bay University as an Assistant Professor, where I will establish the 55AA Security Lab.
 
+Life is a long journey. I grew up in a small border town, and my path has since taken me to Beijing, Hangzhou, and Switzerland, and now to Dongguan. In Beijing, I studied electrical engineering at the Beijing Institute of Technology. In Hangzhou, at Zhejiang University, I found my way into cybersecurity. In Switzerland, at EPFL, I worked with a research community that takes system security seriously, and it pushed my thinking further. Each place has reshaped how I see problems, and joining Great Bay University is a continuation of that journey.
+
 ## What is Great Bay University?
 
 Great Bay University (GBU) is a newly established undergraduate university. In June 2025, the Ministry of Education approved its establishment. In December of the same year, the university held its founding ceremony at the Songshan Lake campus in Dongguan, Guangdong. Its founding president, Tian Gang, is a member of the Chinese Academy of Sciences.[^1][^2]
