@@ -2,6 +2,7 @@
 title: "55AA实验室成员过程管理"
 description: "记录55AA实验室在成员招募、训练、活动、考核、激励和出口方面的过程管理方法。"
 date: "2026-09-19"
+datetime: "2026-09-19T17:04:59Z"
 language: "zh"
 slug: "55aa-member-process-management"
 tags:

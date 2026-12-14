@@ -11,6 +11,7 @@ const blog = defineCollection({
     title: z.string(),
     description: z.string(),
     date: z.string(),
+    datetime: z.string().datetime().optional(),
     language: z.enum(['en', 'zh']),
     slug: z.string(),
     tags: z.array(z.string()).min(1),
