@@ -10,7 +10,7 @@ tags:
 draft: true
 ---
 
-I am a postdoctoral researcher at EPFL, working with Prof. Mathias Payer in the HexHive laboratory. I received my PhD in 2023 from Zhejiang University under the guidance of Prof. Yajin Zhou. My research is in system security, aiming to establish a chain of trust across the full technology stack, from low-level software to user applications, and from individual computers to large-scale distributed and heterogeneous systems. My work has appeared at IEEE S&P, USENIX Security, ACM CCS, and ISOC NDSS, and has received best paper awards at USENIX Security'24, ACM RAID'24, and USENIX WOOT'26. In January 2027, I will join Great Bay University as an Assistant Professor, where I will establish the 55AA Security Lab.
+I received my PhD in 2023 from Zhejiang University under the guidance of Prof. Yajin Zhou. I then worked as a postdoctoral researcher at EPFL's HexHive laboratory with Prof. Mathias Payer until October 2026. My research is in system security, aiming to establish a chain of trust across the full technology stack, from low-level software to user applications, and from individual computers to large-scale distributed and heterogeneous systems. My work has appeared at IEEE S&P, USENIX Security, ACM CCS, and ISOC NDSS, and has received best paper awards at USENIX Security'24, ACM RAID'24, and USENIX WOOT'26. In January 2027, I will join Great Bay University as an Assistant Professor, where I will establish the 55AA Security Lab.
 
 ## What is Great Bay University?
 
