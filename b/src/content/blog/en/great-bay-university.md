@@ -23,7 +23,7 @@ Great Bay University (GBU) is a newly established undergraduate university. In J
 - **Large-scale science facilities.** The university has established cooperation with large scientific facilities, including the China Spallation Neutron Source.[^1]
 - **Faculty.** According to media reports, the university has more than 300 research faculty, all of whom hold a PhD. Over 70% have overseas study or work experience, and 78 are national-level talents.[^1]
 - **Inaugural cohort.** The first intake in 2025 enrolled 80 undergraduates from 53 high schools in 16 cities in Guangdong. Five undergraduate majors were initially offered: Mathematics and Applied Mathematics, Physics, Materials Science and Engineering, Computer Science and Technology, and Industrial Engineering.[^1]
-- **Location.** The university runs on a "one university, two campuses" plan, with campuses at Songshan Lake and Binhai Bay. The Songshan Lake campus lies within the preparatory zone of the Greater Bay Area Comprehensive National Science Center.[^1][^4]
+- **Location.** The university runs on a "one university, two campuses" plan, with campuses at Songshan Lake and Binhai Bay. The Songshan Lake campus lies within the preparatory zone of the Greater Bay Area Comprehensive National Science Center.[^1][^4] The Binhai Bay campus is in Dongguan's Binhai Bay New Area. Section 1 of its first phase topped out in September 2025, with completion and opening expected in 2027, and the feasibility study for the second phase has been approved.[^5][^6]
 
 ## Campus life
 
@@ -45,3 +45,5 @@ Prospective students who are interested in research or applications can contact 
 [^2]: 21st Century Business Herald (21 经济网), "Great Bay University Opens Today: Freshmen Do Not Choose a Major After Enrollment" (就在今天，大湾区大学来了！大一新生入学后先不分专业), December 6, 2025. <https://www.21jingji.com/article/20251206/herald/08c2cd585566c45a5b233faf380ca53d.html>. Accessed December 14, 2026.
 [^3]: Great Bay University official website, "Songshan Lake Campus" (松山湖校区). <https://www.gbu.edu.cn/campus.html>. Accessed December 14, 2026.
 [^4]: Sina Finance, "Great Bay University Comes to Town with Two Campuses, Songshan Lake and Binhai Bay" (大湾区大学来了 设置松山湖、滨海湾两个校区), June 12, 2025. <https://finance.sina.com.cn/jjxw/2025-06-12/doc-inezuhup8527935.shtml>. Accessed December 14, 2026.
+[^5]: Dongguan Municipal People's Government portal, "Great Bay University (Binhai Bay Campus) Phase One, Section 1 Main Structure Fully Topped Out" (大湾区大学（滨海湾校区）一期第一标段主体结构全面封顶), September 30, 2025. <https://www.dg.gov.cn/zdjsxmpzhsslyxxgkzl/bm/scjj/content/post_4442397.html>. Accessed December 14, 2026.
+[^6]: 21st Century Business Herald (21 经济网), "This Dongguan University Overlooks the Sea Reaches a Milestone" (东莞这所能看海的大学，迎来标志性进展), November 4, 2026. <https://www.21jingji.com/article/20261104/herald/e0f6117c0dd3ef17b057e19bfa060231.html>. Accessed December 14, 2026.
