@@ -1,5 +1,5 @@
 ---
-title: "Great Bay University (GBU): No Major in Year One, Dual Mentors, and Campus Life"
+title: "The Great Bay University I Will Join: No Major in Year One, Dual Mentors, and Campus Life"
 description: "An overview of Great Bay University's distinctive programs, faculty, and campus life, and of the 55AA Security Lab Qiang Liu will establish there: encouraging undergraduates to join research, supporting master's and PhD students in external internships and academic conferences, and advancing short visits to Switzerland."
 date: "2026-12-14"
 language: "en"
