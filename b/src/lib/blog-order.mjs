@@ -12,3 +12,10 @@ export function publishedAt(data) {
 export function compareNewestFirst(a, b) {
   return publishedAt(b.data) - publishedAt(a.data);
 }
+
+// Published posts first, then drafts; each group newest first. Drafts never
+// interleave with published posts.
+export function orderPublishedFirst(posts) {
+  const isDraft = (post) => (post.data.draft ? 1 : 0);
+  return [...posts].sort((a, b) => isDraft(a) - isDraft(b) || compareNewestFirst(a, b));
+}
