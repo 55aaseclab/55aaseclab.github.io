@@ -98,23 +98,6 @@
                 ]
               },
               "subsections": []
-            },
-            {
-              "key": "services",
-              "title": {
-                "en": "Services",
-                "zh": "学术服务"
-              },
-              "items": {
-                "en": [
-                  "Program Committees: IEEE/ACM ASE 2025, USENIX Security 2025",
-                  "Reviewer: ACM TIFS, ACM CSUR, ACM TOSEM"
-                ],
-                "zh": [
-                  "程序委员会：IEEE/ACM ASE 2025、USENIX Security 2025",
-                  "审稿人：ACM TIFS、ACM CSUR、ACM TOSEM"
-                ]
-              }
             }
           ]
         },
