@@ -8,7 +8,7 @@ slug: "join-55aa-security-lab"
 tags:
   - "招生"
   - "实验室"
-draft: true
+draft: false
 ---
 
 我是刘强，将于 2027 年 1 月加入大湾区大学，任助理教授，组建 55AA Security Lab。这篇文章写给考虑加入实验室联合体的同学。
