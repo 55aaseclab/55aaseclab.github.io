@@ -51,7 +51,7 @@ We use three things to implement human over the agentic process.
 
 **Interaction: agents operate, and people follow the process and judge on boards.** Agents carry out the concrete operations. People check progress and results on the board and decide whether to approve.
 
-**Software and hardware stack: BitOS boards and apps.** Agents connect to BitOS and use task cards, tickets and various apps to do the work. People use BitOS as a workbench to assign tasks, review results and make decisions. BitOS's boards, tickets and other features are still being improved. Official site: [BitOS](https://team.bitlogue.cn/). The instance the lab runs itself: [lab BitOS](https://wanghai.jianxiaoyitech.com/). [^4]
+**Software and hardware stack: BitOS boards and apps.** Agents connect to BitOS and use task cards, tickets and various apps to do the work. People use BitOS as a workbench to assign tasks, review results and make decisions. Official site: [BitOS](https://team.bitlogue.cn/). The instance the lab runs itself: [lab BitOS](https://wanghai.jianxiaoyitech.com/). [^4]
 
 ## Questions you may have
 
