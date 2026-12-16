@@ -51,7 +51,7 @@ draft: false
 
 **交互方式：agent 代为操作，人通过看板查看过程、做判断。** agent 代为执行具体操作，人在看板上查看进展和结果，决定是否通过。
 
-**软硬件栈：BitOS 看板与 App。** agent 接入 BitOS，使用任务卡片、提单和各类 App 完成工作；人把 BitOS 当作工作台，安排任务、查看结果、做出决定。BitOS 的看板、提单等功能仍在逐步完善。BitOS 官网见[官网](https://team.bitlogue.cn/)，实验室自建的实例见[实验室 BitOS](https://wanghai.jianxiaoyitech.com/)。[^4]
+**软硬件栈：BitOS 看板与 App。** agent 接入 BitOS，使用任务卡片、提单和各类 App 完成工作；人把 BitOS 当作工作台，安排任务、查看结果、做出决定。BitOS 官网见[官网](https://team.bitlogue.cn/)，实验室自建的实例见[实验室 BitOS](https://wanghai.jianxiaoyitech.com/)。[^4]
 
 ## 你可能关心的问题
 
