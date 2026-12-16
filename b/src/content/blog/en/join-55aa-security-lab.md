@@ -37,21 +37,21 @@ The collaboration protocol is at [PROTOCOL.md](https://github.com/55aaseclab/con
 
 ## AI-native: people stay above the process
 
-By AI-native we mean human over the process: people stay above the process, setting direction, judging results and taking responsibility. This is a question of how work is divided, and also of human agency and of how this change will reshape work and society. To use AI well, you have to understand it. To review what AI produces, you have to understand it. To be accountable for results, you still have to understand it.
+By AI-native we mean human over the agentic process, that is, people working through AI agents. Looking at workflow, interaction, and the software and hardware stack, people have long worked by hand, and the existing designs of organizations, interfaces and systems have fallen behind the times.
 
-In practice, three things follow:
+In practice, people make three shifts:
 
-- **AI workstations, with a person in the loop.** Work is split by task. AI takes what it does well, such as large-scale search, repetitive implementation, batch verification and first drafts, and hands it to agents. People keep what they do well: framing questions, judging what is worth doing, making trade-offs and taking responsibility for results. Every key step has a person's sign-off. People are not bystanders.
-- **A change in how we interact.** Agents interact with software, data and the outside world on our behalf. People follow the process, check results and decide whether to approve through interfaces (UI/UX). Good interfaces make review easy. Poor ones turn review into a formality.
-- **Software and hardware rewritten for AI.** Software and hardware that do not suit agents will be phased out: systems with unclear interfaces, systems that can only be operated by clicking, and systems whose state cannot be read. Our research and engineering will also aim at systems that agents can read, use and be reviewed on.
+- **Workflow: from people doing the work to people in the loop.** Work used to be done by people from start to finish. Now people hand large-scale search, repetitive implementation, batch verification and first drafts to agents, and keep framing questions, judging what is worth doing, making trade-offs, and signing off at every key step.
+- **Interaction: from direct operation to operating through agents.** People used to click through software and handle data directly. Now people have agents interact with software, data and the outside world on their behalf, and check the process and results through interfaces (UI/UX) and decide whether to approve.
+- **Software and hardware stack: from designed for people to readable, usable and reviewable by agents.** People will phase out software and hardware with unclear interfaces, systems that can only be operated by clicking, and systems whose state cannot be read. Their research and engineering will aim at systems that agents can read, use and be reviewed on.
 
-We use three things to keep people and agents in the same process.
+We use three things to implement human over the agentic process.
 
-**GitHub main and sub-repositories, driven by the constitution, PRDs and the collaboration protocol.** The constitution sets the rules, and the PRD states what to build and to what standard. The main repository records goals, delivery order and releases according to the PRD. Sub-repositories hold the implementation. Each change goes in as a pull request and is merged only after a named reviewer checks it against the PRD's acceptance items.
+**Workflow: a GitHub main repository and sub-repositories, driven by the constitution, PRDs and the collaboration protocol.** People assign tasks, and agents, following the rules, turn people's intent into the PRD, which states what to build and to what standard. The main repository holds the PRD and records goals, delivery order and releases. Concrete implementation goes in sub-repositories. Each change is submitted as a pull request; people appoint a reviewer, who checks it against the PRD's acceptance items before it is merged. Cross-department work follows the same process: people file a ticket stating the matter, the deliverables and the expected time; the receiving department accepts it, writes back the results and evidence when done, and the requester accepts them. Business support goes to SSC; external promotion goes to VOC.
 
-**BitOS board and app.** BitOS borrows the idea of an operating system and builds a workbench around agents, with agent access, task cards and a range of apps in one place. BitOS aims to reshape the software stack, connect data silos and raise efficiency. Official site: [BitOS](https://team.bitlogue.cn/). The instance the lab runs itself: [lab BitOS](https://wanghai.jianxiaoyitech.com/). [^4]
+**Interaction: agents operate, and people follow the process and judge on boards.** Agents carry out the concrete operations. People check progress and results on the board and decide whether to approve.
 
-**Tickets and write-back are the interface between departments.** When another department needs to take part, the requesting department files a ticket stating the matter, the deliverables and the expected time. The receiving department accepts it, and once the work is done it writes back the results and evidence, which the requester then accepts. Business support goes to SSC; external promotion goes to VOC. Every interaction follows this same process.
+**Software and hardware stack: BitOS boards and apps.** Agents connect to BitOS and use task cards, tickets and various apps to do the work. People use BitOS as a workbench to assign tasks, review results and make decisions. Official site: [BitOS](https://team.bitlogue.cn/). The instance the lab runs itself: [lab BitOS](https://wanghai.jianxiaoyitech.com/). [^4]
 
 ## Questions you may have
 
