@@ -18,11 +18,11 @@
     },
     {
       "id": "cybersecurity-ai",
-      "title": { "en": "Cybersecurity LLMs, AI agents, and benchmarks", "zh": "网安大模型、AI 智能体与基准" },
+      "title": { "en": "Low-Latency Interactive Models, Benchmarks, and Agents for Cybersecurity", "zh": "面向网络安全的低延迟交互模型、基准与智能体" },
       "href": { "en": "/library/research-methods/", "zh": "/zh/library/research-methods/" },
       "body": {
-        "en": "Facilitate cybersecurity LLMs, study AI agents that operate on complex systems, and develop benchmarks for measuring their capabilities and limitations.",
-        "zh": "促进网安大模型发展，研究运行于复杂系统之上的 AI 智能体，并建立衡量其能力与局限的基准。"
+        "en": "We study how to train and deploy small models that track changes on screen and respond promptly to users, and how to build cybersecurity agents with them. One setting is a simulated enterprise desktop where an agent verifies a request, choosing its next action from the current screen and recent actions. The user can interrupt at any point. We evaluate whether the agent completes the task correctly, how long it takes to perform the first correct action, and how quickly it stops after an interruption.",
+        "zh": "我们研究如何训练和部署能够持续观察界面变化、及时响应用户指令的小模型，并用它们构建网络安全智能体。我们以模拟企业桌面上的安全核验为例。智能体根据当前界面和操作历史选择下一步动作，用户可以随时打断。评测既考察核验结果是否正确，也衡量从收到指令到执行首个正确动作的时间，以及用户打断后智能体停止操作的时间。"
       }
     },
     {
