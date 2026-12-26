@@ -18,7 +18,7 @@ I am Qiang Liu. In January 2027, I will join Great Bay University as an Assistan
 Research directions:
 
 - **Full-lifecycle system security**: security across a system's whole life, from requirements and design through implementation, deployment, operation, maintenance and retirement.
-- **Cybersecurity LLMs, AI agents and benchmarks**: advancing cybersecurity LLMs, studying AI agents that operate on complex systems, and building benchmarks that measure what they can and cannot do.
+- **Low-Latency Interactive Models, Benchmarks, and Agents for Cybersecurity**. We study how to train and deploy small models for agents that track screen changes and respond to interruptions. We use verification tasks on a simulated enterprise desktop to study accuracy, response latency, and time to stop after an interruption.
 - **Meta-science**: studying how security knowledge is produced, evaluated and organized, and how to make it more reproducible and useful.
 
 For possible projects, see [student projects](/en/projects/).
