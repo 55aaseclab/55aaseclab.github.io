@@ -2,6 +2,7 @@
 title: "55AA实验室科研项目过程管理"
 description: "从0-1验证、认知分配、调研验证、论文投稿、成果强化和反思提高六个环节，记录55AA实验室的科研项目过程管理方法。"
 date: "2026-09-19"
+datetime: "2026-09-19T16:10:40Z"
 language: "zh"
 slug: "55aa-research-project-process-management"
 tags:

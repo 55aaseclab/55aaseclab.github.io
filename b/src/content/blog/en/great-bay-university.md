@@ -2,6 +2,7 @@
 title: "The Great Bay University I Will Join: No Major in Year One, Dual Mentors, and Campus Life"
 description: "An overview of Great Bay University's distinctive programs, faculty, and campus life, and of the lab I will establish there: encouraging undergraduates to join research, supporting master's and PhD students in external internships and academic conferences, and advancing short visits to Switzerland."
 date: "2026-12-14"
+datetime: "2026-12-14T09:12:02Z"
 language: "en"
 slug: "great-bay-university"
 tags:

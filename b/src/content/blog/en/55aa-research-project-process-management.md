@@ -2,6 +2,7 @@
 title: "Research Project Process Management at 55AA Lab"
 description: "The 55AA Lab research project management process covers 0-1 validation, cognitive alignment, investigation and validation, paper submission, outcome strengthening, and reflection and improvement."
 date: "2026-09-19"
+datetime: "2026-09-19T16:10:40Z"
 language: "en"
 slug: "55aa-research-project-process-management"
 tags:
