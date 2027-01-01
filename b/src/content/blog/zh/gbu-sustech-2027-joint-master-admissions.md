@@ -1,6 +1,6 @@
 ---
 title: "大湾区大学与南方科技大学2027年联合培养硕士研究生招生通知"
-description: "为进一步深化研究生教育综合改革，服务国家、省战略需求，推动新设本科高校快速提升人才培养水平，大湾区大学与南方科技大学开展联合培养硕士研究生项目。"
+description: "2027 级联合培养硕士报名已截止。已报名、正在选择实验室的同学可提前联系导师。"
 date: "2026-10-08"
 language: "zh"
 slug: "gbu-sustech-2027-joint-master-admissions"
@@ -9,6 +9,8 @@ tags:
 sourceUrl: "https://www.gbu.edu.cn/pydt_details/1466.html"
 draft: false
 ---
+
+**2027 级联合培养硕士报名已截止。** 已报名、正在选择实验室的同学，欢迎提前联系 55AA 安全实验室刘强老师。[cyruscyliu@gmail.com](mailto:cyruscyliu@gmail.com)
 
 为进一步深化研究生教育综合改革，服务国家、省战略需求，推动新设本科高校快速提升人才培养水平，大湾区大学与南方科技大学开展联合培养硕士研究生项目。
 
@@ -28,7 +30,7 @@ draft: false
 
 ## 二、报考
 
-本联培项目，报考请参考[《南方科技大学2027年硕士研究生招生简章》](https://gs.sustech.edu.cn/#/admission/detail?current_child_id=86&id=92&article_id=3579)，招生单位选择[《南方科技大学2027级硕士研究生招生专业目录-普通招考》](https://gs.sustech.edu.cn/#/admission/detail?current_child_id=86&id=92&article_id=3577)中"028大湾区大学联合培养"，请考生根据招生简章要求完成报名。
+本轮报考依据为[《南方科技大学2027年硕士研究生招生简章》](https://gs.sustech.edu.cn/#/admission/detail?current_child_id=86&id=92&article_id=3579)，对应招生单位为[《南方科技大学2027级硕士研究生招生专业目录-普通招考》](https://gs.sustech.edu.cn/#/admission/detail?current_child_id=86&id=92&article_id=3577)中的“028 大湾区大学联合培养”。
 
 ## 三、联培教育特色
 
