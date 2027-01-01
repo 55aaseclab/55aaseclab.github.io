@@ -178,6 +178,101 @@
       "contact": ""
     },
     {
+      "id": "automated-penetration-testing",
+      "researchArea": "systems-security",
+      "tags": [
+        {
+          "en": "Automated Attack and Defense",
+          "zh": "自动攻防"
+        },
+        {
+          "en": "Engineering",
+          "zh": "工程"
+        },
+        {
+          "en": "Master's capstone",
+          "zh": "硕士毕业设计"
+        }
+      ],
+      "href": "",
+      "training": [],
+      "title": {
+        "en": "108 Technical Foundations for Automated Penetration Testing",
+        "zh": "108 自动化渗透测试技术储备"
+      },
+      "introduction": {
+        "en": "This master’s project surveys existing work on automated penetration testing and organizes its findings as a technical reference for the lab.",
+        "zh": "围绕自动化渗透测试梳理已有研究、整理技术资料，为实验室积累研究基础。"
+      },
+      "contact": ""
+    },
+    {
+      "id": "autoresearch-engine",
+      "researchArea": "meta-science",
+      "tags": [
+        {
+          "en": "Engineering",
+          "zh": "工程"
+        },
+        {
+          "en": "Master's capstone",
+          "zh": "硕士毕业设计"
+        }
+      ],
+      "href": "",
+      "training": [],
+      "title": {
+        "en": "109 Building the Autoresearch Engine",
+        "zh": "109 Autoresearch 引擎搭建"
+      },
+      "introduction": {
+        "en": "We are building an engine to automate and formalize systems security research. It brings together literature search, survey generation, research intelligence and workflows for use across the lab. Our research spans reproducing papers, generating surveys, creating tools, identifying research questions and transferring research into practice.",
+        "zh": "我们搭建 Autoresearch 引擎，把论文检索、综述生成和科研情报挖掘整合到实验室可规模化使用的科研工作流中。我们致力于系统安全研究的自动化和形式化，研究路线包括论文复现、综述生成、工具创造、问题发现和科技转化。"
+      },
+      "contact": ""
+    },
+    {
+      "id": "small-model-training-and-inference",
+      "researchArea": "cybersecurity-ai",
+      "tags": [],
+      "href": "",
+      "training": [],
+      "title": {
+        "en": "Training and Inference for Small Models",
+        "zh": "小模型训练与推理"
+      },
+      "introduction": {
+        "en": "We train and deploy small models that observe the desktop and stop when a user interrupts. In simulated enterprise workflows and security incident investigations, we measure task accuracy, time to the first correct action and time to stop after an interruption.",
+        "zh": "我们尝试训练和部署能持续观察桌面、在用户打断时及时停下的小模型。在模拟企业业务流程和安全事件溯源任务中，我们评估任务准确性，并测量模型做出首个正确动作需要多久、收到打断指令后多久能停下。"
+      },
+      "contact": ""
+    },
+    {
+      "id": "trustworthy-pd-inference",
+      "researchArea": "cybersecurity-ai",
+      "tags": [
+        {
+          "en": "Engineering",
+          "zh": "工程"
+        },
+        {
+          "en": "Master's capstone",
+          "zh": "硕士毕业设计"
+        }
+      ],
+      "href": "",
+      "training": [],
+      "title": {
+        "en": "110 Trustworthy Inference with Disaggregated Prefill and Decode",
+        "zh": "110 基于 PD 分离的可信推理方案"
+      },
+      "introduction": {
+        "en": "When prefill and decode run on separate resources, how can a security application verify the inference result? We study this question for multimodal models and assess the cost of verification alongside the cost of inference.",
+        "zh": "将预填充（prefill）与解码（decode）分开部署后，安全应用如何验证推理结果？我们面向多模态模型研究这一问题，并评估验证开销对推理成本的影响。"
+      },
+      "contact": ""
+    },
+    {
       "id": "regression-aware-llm-system-programming",
       "researchArea": "cybersecurity-ai",
       "tags": [
@@ -225,12 +320,12 @@
       "href": "",
       "training": [],
       "title": {
-        "en": "202 Cyberspace Range",
-        "zh": "202 网络空间靶场"
+        "en": "202 Digital Cyber Range",
+        "zh": "202 网络空间数字靶场"
       },
       "introduction": {
-        "en": "This PhD research project builds a cyberspace range that mimics realistic cybersecurity environments at scale. The range combines complex infrastructure, strategic multi-step missions, realistic attacker and defender workflows, and large numbers of predefined agents to create reproducible yet dynamic cyber scenarios. The goal is to exercise and evaluate cyber models in settings closer to real operations, where success depends not only on isolated vulnerability solving, but also on planning, adaptation, coordination, situational awareness, and long-horizon decision making.",
-        "zh": "本博士科研项目构建一个贴近真实网络安全环境的网络空间靶场。该靶场结合复杂基础设施、战略性多阶段任务、真实攻防流程，以及大规模预定义智能体，形成可复现且动态演化的网络安全场景。项目目标是在更接近真实行动的环境中训练和评测 cyber model，使其能力不只停留在单点漏洞求解，而是覆盖规划、适应、协同、态势感知和长周期决策。"
+        "en": "This doctoral project studies how to automate scenario orchestration at scale in a cyber range and how scenarios evolve over time. We organize network topologies, services and events into reproducible scenarios, study how they evolve as events occur and participants act, and use them to evaluate models across a sequence of tasks.",
+        "zh": "数字靶场的研究重点是大规模、自动化、编排和演进。我们把网络拓扑、服务和事件组织成可复现的场景，研究场景如何随事件和参与者的操作而演进，并用这些场景评估模型在连续任务中的表现。"
       },
       "contact": ""
     },
@@ -343,6 +438,64 @@
           "url": "https://www.insc.tsinghua.edu.cn/info/1192/4432.htm"
         }
       ],
+      "contact": ""
+    },
+    {
+      "id": "community-simulation",
+      "researchArea": "systems-security",
+      "tags": [
+        {
+          "en": "Digital Twins",
+          "zh": "数字孪生"
+        },
+        {
+          "en": "Research",
+          "zh": "科研"
+        },
+        {
+          "en": "PhD project",
+          "zh": "博士项目"
+        }
+      ],
+      "href": "",
+      "training": [],
+      "title": {
+        "en": "205 Community Simulation in Cyberspace",
+        "zh": "205 网络空间社群模拟"
+      },
+      "introduction": {
+        "en": "This project studies communication and emergent group behavior in large-scale simulations of communities of intelligent agents. We study who communicates with whom, how each agent responds to the information it receives, and how patterns of cooperation emerge from these local interactions.",
+        "zh": "社群模拟的研究重点是大规模、智能化、通信和涌现。我们用智能体模拟社群成员，观察它们与谁通信、如何根据信息调整行为，以及这些局部互动如何涌现出群体层面的协作模式。"
+      },
+      "contact": ""
+    },
+    {
+      "id": "hardening-verification",
+      "researchArea": "systems-security",
+      "tags": [
+        {
+          "en": "Automated Attack and Defense",
+          "zh": "自动攻防"
+        },
+        {
+          "en": "Research",
+          "zh": "科研"
+        },
+        {
+          "en": "PhD project",
+          "zh": "博士项目"
+        }
+      ],
+      "href": "",
+      "training": [],
+      "title": {
+        "en": "206 Automated System Hardening and Verification",
+        "zh": "206 系统自动化加固与验证"
+      },
+      "introduction": {
+        "en": "How should a system hardening baseline be defined? This project studies how to automate the configuration changes that the baseline calls for and verify that they provide the intended protection.",
+        "zh": "我们研究如何定义系统加固基线、按基线自动完成配置变更，并验证这些变更是否达到预期的防护效果。"
+      },
       "contact": ""
     },
     {

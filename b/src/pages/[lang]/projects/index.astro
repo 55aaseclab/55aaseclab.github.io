@@ -16,9 +16,9 @@ export function getStaticPaths(){return ['en','zh'].map(lang=>({params:{lang},pr
 {filterOptions.map(option=><button type="button" class="tag filter-button" data-project-filter={option.key} aria-pressed="false">{option.label}</button>)}
 </div>
 <div id="project-list">{data.projects.map(p=>
-<article data-project-filters={projectFilterKeys(p).join('|')}>
+<article id={p.id} data-project-filters={projectFilterKeys(p).join('|')}>
 <p class="title">
-<a href={p.detailSlug ? `/${lang}/projects/${p.detailSlug}/` : text(p.href)}>{text(p.title)}</a>{projectTags(p).map((tag) => <> <span class="tag">{tag}</span></>)}
+<a href={p.detailSlug ? `/${lang}/projects/${p.detailSlug}/` : (text(p.href) || `#${p.id}`)}>{text(p.title)}</a>{projectTags(p).map((tag) => <> <span class="tag">{tag}</span></>)}
 </p>
 <p>{text(p.introduction) || (lang === 'zh' ? '待定' : 'TBD')}</p>
 </article>)}</div></main>
